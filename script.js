@@ -319,3 +319,45 @@ new IntersectionObserver((entries)=>{
 fadeElements.forEach((el)=>{
     observer.observe(el);
 });
+
+const form = document.getElementById("subscribeForm");
+const email = document.getElementById("email");
+const errorMsg = document.getElementById("errorMsg");
+
+email.addEventListener("input", function(){
+
+    const pattern =
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if(pattern.test(email.value.trim())){
+
+        errorMsg.style.display = "none";
+        errorMsg.innerHTML = "";
+    }
+
+});
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const pattern =
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if(!pattern.test(email.value.trim())){
+
+        errorMsg.style.display = "block";
+        errorMsg.innerHTML =
+        "Please enter a valid email address";
+
+        return;
+    }
+
+    errorMsg.style.display = "none";
+    errorMsg.innerHTML = "";
+
+    alert("Thank you for subscribing!");
+
+    form.reset();
+
+});

@@ -261,6 +261,15 @@ video{
     max-width:700px;
 }
 
+.hero-buttons{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    margin-top:30px;
+}
+
+
+
 .btn{
     display:inline-flex;
     align-items:center;
@@ -559,9 +568,28 @@ video{
         margin:auto;
         line-height:1.8;
     }
+     .about-content{
+        text-align:center;
+    }
 
+    .about-content .btn{
+        margin:25px auto 0;
+         background:#FFD700 !important;
+        
+    }
+
+
+    }
+
+
+.about-content .btn{
+    margin-top:25px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:#FFD700 !important;
+     
 }
-
 /* =========================
    WHY US
 ========================= */
@@ -694,6 +722,13 @@ video{
         font-size:42px;
 
         line-height:1.2;
+          .story-content{
+        text-align:center;
+    }
+
+    .story-content .btn{
+        margin:25px auto 0;
+    }
     }
 
     .story-content p{
@@ -705,6 +740,13 @@ video{
         line-height:1.8;
     }
 
+}
+
+.story-content .btn{
+    margin-top:25px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
 }
 /* =========================
    GALLERY
@@ -876,7 +918,6 @@ video{
 /* =========================
    NEWSLETTER
 ========================= */
-
 .newsletter{
     background:#111;
     color:#fff;
@@ -891,24 +932,55 @@ video{
 
 .newsletter form{
     margin-top:30px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
 }
 
 .newsletter input{
     width:350px;
     max-width:90%;
-    padding:15px;
+
+    height:60px;
+
+    padding:0 20px;
+
     border:none;
     border-radius:40px;
+
+    box-sizing:border-box;
 }
 
 .newsletter button{
-    padding:15px 35px;
+    background:#FFD700;
+    color:#111;
+
+    height:60px;
+
+    padding:0 40px;
+
     border:none;
-    background:var(--accent);
+
     border-radius:40px;
-    font-weight:600;
+
+    font-size:18px;
+    font-weight:700;
+
     cursor:pointer;
-    margin-left:15px;
+
+    transition:.4s ease;
+
+    box-sizing:border-box;
+}
+
+.newsletter button:hover{
+    background:#ffcc00;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 25px rgba(255,215,0,.35);
 }
 
 @media(max-width:768px){
@@ -923,12 +995,12 @@ video{
     .newsletter input{
         width:100%;
         max-width:320px;
-        margin:0;
     }
 
     .newsletter button{
-        width:180px;
-        margin:0;
+        width:260px;
+        height:60px;
+        font-size:18px;
     }
 
 }
@@ -1311,4 +1383,10 @@ footer{
     opacity:1;
 
     transform:translateY(0);
+}
+
+#errorMsg{
+    display:none;
+    color:red;
+    margin-top:10px;
 }

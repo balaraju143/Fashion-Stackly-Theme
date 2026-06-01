@@ -522,18 +522,22 @@ Stay Updated
 Subscribe to receive latest fashion news.
 </p>
 
-<form>
+<form id="subscribeForm">
 
-<input
-type="email"
-placeholder="Enter your email">
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter your email"
+        
+    >
 
-<button>
-Subscribe
-</button>
+    <button type="submit">
+        Subscribe
+    </button>
 
 </form>
 
+<p id="errorMsg"></p>
 </section>
 
 <!-- FOOTER -->
@@ -568,6 +572,8 @@ Subscribe
             <a href="404.html">Services</a>
 
             <a href="404.html">Blog</a>
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms & Conditions</a>
 
         </div>
 
@@ -616,7 +622,7 @@ Subscribe
                 </a>
 
                 <a href="404.html">
-                    <i class="fab fa-twitter"></i>
+                  <i class="fa-brands fa-x-twitter"></i>  
                 </a>
 
                 <a href="404.html">
