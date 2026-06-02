@@ -227,32 +227,6 @@ buttons.forEach(btn => {
 // NEWSLETTER FORM
 // =========================
 
-const newsletterForm = document.querySelector(".newsletter form");
-
-if (newsletterForm) {
-
-    newsletterForm.addEventListener("submit", (e) => {
-
-        e.preventDefault();
-
-        const email = newsletterForm.querySelector("input").value;
-
-        if (email.trim() === "") {
-
-            alert("Please enter your email");
-
-            return;
-
-        }
-
-        alert("Thank you for subscribing!");
-
-        newsletterForm.reset();
-
-    });
-
-}
-
 // =========================
 // CURRENT YEAR COPYRIGHT
 // =========================
@@ -323,6 +297,7 @@ fadeElements.forEach((el)=>{
 const form = document.getElementById("subscribeForm");
 const email = document.getElementById("email");
 const errorMsg = document.getElementById("errorMsg");
+const successMsg = document.getElementById("successMsg");
 
 email.addEventListener("input", function(){
 
@@ -333,6 +308,7 @@ email.addEventListener("input", function(){
 
         errorMsg.style.display = "none";
         errorMsg.innerHTML = "";
+
     }
 
 });
@@ -346,6 +322,9 @@ form.addEventListener("submit", function(e){
 
     if(!pattern.test(email.value.trim())){
 
+        successMsg.style.display = "none";
+        successMsg.innerHTML = "";
+
         errorMsg.style.display = "block";
         errorMsg.innerHTML =
         "Please enter a valid email address";
@@ -356,8 +335,17 @@ form.addEventListener("submit", function(e){
     errorMsg.style.display = "none";
     errorMsg.innerHTML = "";
 
-    alert("Thank you for subscribing!");
+    successMsg.style.display = "block";
+    successMsg.innerHTML =
+    "Thank you for subscribing!";
 
     form.reset();
+
+    setTimeout(() => {
+
+        successMsg.style.display = "none";
+        successMsg.innerHTML = "";
+
+    }, 3000);
 
 });

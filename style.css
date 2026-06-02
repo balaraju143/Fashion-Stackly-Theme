@@ -1013,7 +1013,6 @@ footer{
     color:#fff;
     padding:70px 8% 20px;
 }
-
 .footer-container{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
@@ -1093,6 +1092,32 @@ footer{
     }
 
 }
+
+
+.footer-policy{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.footer-policy a{
+    color:#ddd;
+    text-decoration:none;
+    font-size:14px;
+
+    transition:.3s ease;
+
+    display:inline-block;
+    position:relative;
+}
+
+.footer-policy a:hover{
+    color:#FFD700;
+    transform:translateX(8px);
+}
+
+
 
 /* =========================
    ANIMATIONS
@@ -1389,4 +1414,56 @@ footer{
     display:none;
     color:red;
     margin-top:10px;
+}
+
+#successMsg{
+    color:#00ff88;
+    margin-top:10px;
+    display:none;
+}
+
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.1);
+
+    margin-top:40px;
+    padding-top:25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+
+    gap:15px;
+}
+
+.footer-policy{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.footer-policy a{
+    color:#ddd;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+.footer-policy a:hover{
+    color:#FFD700;
+}
+
+@media(max-width:768px){
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .footer-policy{
+        justify-content:center;
+        gap:15px;
+    }
+
 }

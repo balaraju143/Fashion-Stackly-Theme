@@ -521,14 +521,12 @@ Stay Updated
 <p>
 Subscribe to receive latest fashion news.
 </p>
-
-<form id="subscribeForm">
+<form id="subscribeForm" novalidate>
 
     <input
-        type="email"
+        type="text"
         id="email"
         placeholder="Enter your email"
-        
     >
 
     <button type="submit">
@@ -538,6 +536,7 @@ Subscribe to receive latest fashion news.
 </form>
 
 <p id="errorMsg"></p>
+<p id="successMsg"></p>
 </section>
 
 <!-- FOOTER -->
@@ -572,8 +571,8 @@ Subscribe to receive latest fashion news.
             <a href="404.html">Services</a>
 
             <a href="404.html">Blog</a>
-            <a href="404.html">Privacy Policy</a>
-            <a href="404.html">Terms & Conditions</a>
+        
+            
 
         </div>
 
@@ -635,9 +634,17 @@ Subscribe to receive latest fashion news.
 
     </div>
 
-    <div class="copyright">
-        © 2026 Stackly Fashion. All Rights Reserved.
+   <div class="footer-bottom">
+
+    <p>© 2026 Stackly Fashion. All Rights Reserved.</p>
+
+    <div class="footer-policy">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms & Conditions</a>
+        <a href="404.html">Cookie Policy</a>
     </div>
+
+</div>
 
 </footer>
 
